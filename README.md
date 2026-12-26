@@ -2,7 +2,7 @@
 
 Estimate the age of an abalone from its size and weight, without cutting the shell.
 
-**Live demo:** https://sriya19.github.io/My-Portfolio/demos/abalone/ (opens when the rebuilt portfolio is published)
+**Live demo:** https://sriya19.github.io/My-Portfolio/demos/abalone/
 
 ![The demo: sliders for the measurements, the predicted age and a 3D shell](docs/screenshot.png)
 
